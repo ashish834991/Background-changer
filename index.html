@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Back-Ground Color Changer</h1>
+    <p>(Project)</p>
+    <img src="download.jpg" alt="color flower" class="icon">
+
+    <p class="instruction">Click on the below circle to change the background color.</p>
+
+    <div class="color-container">
+        <div class="color-circle red" onclick="changeColor('red')"></div>
+        <div class="color-circle green" onclick="changeColor('green')"></div>
+        <div class="color-circle blue" onclick="changeColor('blue')"></div>
+        <div class="color-circle yellow" onclick="changeColor('yellow')"></div>
+        <div class="color-circle purple" onclick="changeColor('purple')"></div>
+    </div>
+
+    <p class="footer">with HTML, CSS and JAVASCRIPT</p>
+    <div class="logo-container">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" class="logo">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" class="logo">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="js" class="logo">
+    </div>
+
+    <script>
+        function changeColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html>
